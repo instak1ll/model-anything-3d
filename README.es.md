@@ -257,6 +257,7 @@ media/                            vídeo, GIF, comparativa
 docs/                             tutorial (inglés y español)
 licenses/                         textos de licencias de terceros
 install.ps1, install.sh           instaladores de arriba
+index.html, .nojekyll             portada de GitHub Pages
 README.es.md                      este README
 ```
 

@@ -249,6 +249,7 @@ media/                            demo video, GIF, comparison
 docs/                             tutorial (English and Spanish)
 licenses/                         third-party license texts
 install.ps1, install.sh           top-level installers
+index.html, .nojekyll             GitHub Pages showcase
 README.es.md                      Spanish README
 ```
 
