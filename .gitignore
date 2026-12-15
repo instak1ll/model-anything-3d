@@ -1,0 +1,31 @@
+# Node and frontend dependencies
+node_modules/
+.vite/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+uv.lock
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# User outputs from running the skill
+projects/
+references/
+captures/
+*.log
+
+# Local video/build intermediate files
+media/_work/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

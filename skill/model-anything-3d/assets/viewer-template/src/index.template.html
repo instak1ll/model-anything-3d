@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>DJI Mavic 4 Pro · 3D Viewer</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="c" aria-label="3D model of the DJI Mavic 4 Pro"></canvas>
+    <div id="vignette"></div>
+
+    <aside id="panel" aria-label="Viewer controls">
+      <div class="eyebrow">DJI · Mavic 4 Pro</div>
+      <h1>Blender Teardown</h1>
+      <p class="lede">Built in Blender from real photos, the manual and official dimensions. Orbit the model, open the interior with X-ray, explode the body and move the gimbal and propellers.</p>
+
+      <section class="group">
+        <div class="label"><span>Views</span></div>
+        <div class="chips" id="views">
+          <button class="chip active" data-view="3q">3/4</button>
+          <button class="chip" data-view="front">Front</button>
+          <button class="chip" data-view="side">Side</button>
+          <button class="chip" data-view="rear">Rear</button>
+          <button class="chip" data-view="top">Top</button>
+          <button class="chip" data-view="bottom">Bottom</button>
+        </div>
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Mode</span></div>
+        <div class="chips mode" id="modes">
+          <button class="chip" id="xray" aria-pressed="false">X-ray</button>
+          <button class="chip" id="turntable" aria-pressed="false">Turntable</button>
+        </div>
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Explode</span><output id="explodev">0%</output></div>
+        <input id="explode" type="range" min="0" max="100" step="1" value="0" aria-label="Explode">
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Propellers</span><output id="propv">0%</output></div>
+        <input id="propspin" type="range" min="0" max="100" step="1" value="0" aria-label="Propeller spin">
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Gimbal</span><span class="hintline">DJI ranges</span></div>
+        <div class="row"><span>Yaw</span><output id="yawv">0°</output></div>
+        <input id="yaw" type="range" min="-22" max="22" step="1" value="0" aria-label="Gimbal yaw">
+        <div class="row"><span>Pitch</span><output id="pitchv">0°</output></div>
+        <input id="pitch" type="range" min="-90" max="70" step="1" value="0" aria-label="Gimbal pitch">
+        <div class="row"><span>Roll</span><output id="rollv">0°</output></div>
+        <input id="roll" type="range" min="-40" max="400" step="1" value="0" aria-label="Gimbal roll">
+        <div class="hintline">Yaw ±22° · Pitch −90..70° · Roll −40..400°</div>
+      </section>
+
+      <button class="reset" id="reset">Reset view and controls</button>
+
+      <div class="foot">
+        <div><b>Sources:</b> DJI specifications, manual v1.0, FCC SS3-L3AB2410 and the DJI store.</div>
+        <div class="warn">The exterior is a 3D reconstruction, not a scan. The interior is simplified and is not official CAD.</div>
+      </div>
+    </aside>
+
+    <div id="hint">Drag to orbit · Scroll to zoom</div>
+
+    <div id="loading"><div class="spinner"></div><span>Loading model</span></div>
+    <div id="error" hidden></div>
+    <noscript>This viewer needs JavaScript.</noscript>
+  </div>
+
+  <script>window.__M4_GLB_B64__ = "/*__GLB__*/";</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>

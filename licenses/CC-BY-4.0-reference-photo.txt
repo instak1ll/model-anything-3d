@@ -1,0 +1,10 @@
+Reference photograph: "DJI Mavic 4 Pro Drone in Flight Napeague New York"
+Author: Hayden Soloviev
+Source: https://commons.wikimedia.org/wiki/File:DJI_Mavic_4_Pro_Drone_in_Flight_Napeague_New_York.jpg
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+File in this repository: examples/mavic-4-pro/sources/reference-photo-hayden.jpg
+
+The photograph is included with attribution under CC BY 4.0. No endorsement by
+the photographer is implied. Changes made for this project: resized/cropped for
+the README and demo video, with credit retained on screen.

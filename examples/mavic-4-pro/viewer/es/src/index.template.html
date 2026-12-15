@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>DJI Mavic 4 Pro · Visor 3D</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="c" aria-label="Modelo 3D del DJI Mavic 4 Pro"></canvas>
+    <div id="vignette"></div>
+
+    <aside id="panel" aria-label="Controles del visor">
+      <div class="eyebrow">DJI · Mavic 4 Pro</div>
+      <h1>Despiece Blender</h1>
+      <p class="lede">Hecho en Blender con fotos reales, manual y cotas oficiales. Orbita, abre el interior con rayos X, despieza el cuerpo y mueve el gimbal y las hélices.</p>
+
+      <section class="group">
+        <div class="label"><span>Vistas</span></div>
+        <div class="chips" id="views">
+          <button class="chip active" data-view="3q">3/4</button>
+          <button class="chip" data-view="front">Frente</button>
+          <button class="chip" data-view="side">Lado</button>
+          <button class="chip" data-view="rear">Atrás</button>
+          <button class="chip" data-view="top">Arriba</button>
+          <button class="chip" data-view="bottom">Abajo</button>
+        </div>
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Modo</span></div>
+        <div class="chips mode" id="modes">
+          <button class="chip" id="xray" aria-pressed="false">Rayos X</button>
+          <button class="chip" id="turntable" aria-pressed="false">Girar</button>
+        </div>
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Despiece</span><output id="explodev">0%</output></div>
+        <input id="explode" type="range" min="0" max="100" step="1" value="0" aria-label="Despiece">
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Hélices</span><output id="propv">0%</output></div>
+        <input id="propspin" type="range" min="0" max="100" step="1" value="0" aria-label="Giro de hélices">
+      </section>
+
+      <section class="group">
+        <div class="label"><span>Gimbal</span><span class="hintline">rangos DJI</span></div>
+        <div class="row"><span>Yaw</span><output id="yawv">0°</output></div>
+        <input id="yaw" type="range" min="-22" max="22" step="1" value="0" aria-label="Yaw del gimbal">
+        <div class="row"><span>Pitch</span><output id="pitchv">0°</output></div>
+        <input id="pitch" type="range" min="-90" max="70" step="1" value="0" aria-label="Pitch del gimbal">
+        <div class="row"><span>Roll</span><output id="rollv">0°</output></div>
+        <input id="roll" type="range" min="-40" max="400" step="1" value="0" aria-label="Roll del gimbal">
+        <div class="hintline">Yaw ±22° · Pitch −90..70° · Roll −40..400°</div>
+      </section>
+
+      <button class="reset" id="reset">Reiniciar vista y controles</button>
+
+      <div class="foot">
+        <div><b>Fuentes:</b> especificaciones DJI, manual v1.0, FCC SS3-L3AB2410 y tienda DJI.</div>
+        <div class="warn">El exterior sigue siendo una reconstrucción 3D, no un escaneo. El interior es simplificado y no es un CAD oficial.</div>
+      </div>
+    </aside>
+
+    <div id="hint">Arrastra para orbitar · Rueda para acercar</div>
+
+    <div id="loading"><div class="spinner"></div><span>Cargando modelo</span></div>
+    <div id="error" hidden></div>
+    <noscript>Este visor necesita JavaScript.</noscript>
+  </div>
+
+  <script>window.__M4_GLB_B64__ = "/*__GLB__*/";</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+{
+  "html": "examples/mavic-4-pro/viewer/mavic4-visor.html",
+  "size": 3432714,
+  "info": {
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "stats": {
+      "nodes": 217,
+      "meshes": 209,
+      "tris": 73580,
+      "materials": 25,
+      "interior": 53,
+      "fade": 92,
+      "explodeGroups": 5
+    },
+    "state": {
+      "xray": false,
+      "explode": 0,
+      "propSpeed": 0,
+      "turntable": false,
+      "view": "3q",
+      "gimbal": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0
+      },
+      "camera": {
+        "position": [
+          0.526,
+          0.478,
+          -0.711
+        ],
+        "target": [
+          0,
+          0.069,
+          0
+        ],
+        "distance": 0.975
+      }
+    },
+    "render": {
+      "nodes": 217,
+      "meshes": 209,
+      "tris": 73580,
+      "materials": 25,
+      "interior": 53,
+      "fade": 92,
+      "explodeGroups": 5
+    },
+    "hasDom": true
+  },
+  "xrayState": {
+    "state": {
+      "xray": true,
+      "explode": 0,
+      "propSpeed": 0,
+      "turntable": false,
+      "view": "3q",
+      "gimbal": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0
+      },
+      "camera": {
+        "position": [
+          0.526,
+          0.478,
+          -0.711
+        ],
+        "target": [
+          0,
+          0.069,
+          0
+        ],
+        "distance": 0.975
+      }
+    },
+    "active": true
+  },
+  "explodeState": {
+    "xray": true,
+    "explode": 100,
+    "propSpeed": 0,
+    "turntable": false,
+    "view": "3q",
+    "gimbal": {
+      "yaw": 0,
+      "pitch": 0,
+      "roll": 0
+    },
+    "camera": {
+      "position": [
+        0.673,
+        0.638,
+        -0.91
+      ],
+      "target": [
+        0,
+        0.114,
+        0
+      ],
+      "distance": 1.247
+    }
+  },
+  "finalState": {
+    "xray": false,
+    "explode": 0,
+    "propSpeed": 0.65,
+    "turntable": false,
+    "view": "3q",
+    "gimbal": {
+      "yaw": 20,
+      "pitch": -80,
+      "roll": 0
+    },
+    "camera": {
+      "position": [
+        0.741,
+        0.478,
+        -0.483
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    }
+  },
+  "turntableState": {
+    "state": {
+      "xray": false,
+      "explode": 0,
+      "propSpeed": 0.65,
+      "turntable": true,
+      "view": "3q",
+      "gimbal": {
+        "yaw": 20,
+        "pitch": -80,
+        "roll": 0
+      },
+      "camera": {
+        "position": [
+          0.74,
+          0.478,
+          -0.484
+        ],
+        "target": [
+          0,
+          0.069,
+          0
+        ],
+        "distance": 0.975
+      }
+    },
+    "active": true
+  },
+  "cameraStates": {
+    "visor-01-3q": {
+      "position": [
+        0.526,
+        0.478,
+        -0.711
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    },
+    "visor-02-front": {
+      "position": [
+        0,
+        0.178,
+        -0.912
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.918
+    },
+    "visor-03-side": {
+      "position": [
+        0.912,
+        0.178,
+        0
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.918
+    },
+    "visor-04-rear": {
+      "position": [
+        0,
+        0.178,
+        0.912
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.918
+    },
+    "visor-05-top": {
+      "position": [
+        0,
+        1.099,
+        0.041
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 1.031
+    },
+    "visor-06-bottom": {
+      "position": [
+        0,
+        -0.961,
+        -0.041
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 1.031
+    },
+    "visor-07-xray": {
+      "position": [
+        0.526,
+        0.478,
+        -0.711
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    },
+    "visor-08-xray-explode": {
+      "position": [
+        0.673,
+        0.638,
+        -0.91
+      ],
+      "target": [
+        0,
+        0.114,
+        0
+      ],
+      "distance": 1.247
+    },
+    "visor-09-gimbal": {
+      "position": [
+        0.526,
+        0.478,
+        -0.711
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    },
+    "visor-11-gimbal-down": {
+      "position": [
+        0.526,
+        0.478,
+        -0.711
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    },
+    "visor-10-spin": {
+      "position": [
+        0,
+        1.099,
+        0.041
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 1.031
+    },
+    "visor-12-turntable": {
+      "position": [
+        0.728,
+        0.478,
+        -0.503
+      ],
+      "target": [
+        0,
+        0.069,
+        0
+      ],
+      "distance": 0.975
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (210,66-102): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,32-50): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,67-85): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,32-50): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,67-85): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision"
+  ]
+}

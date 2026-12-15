@@ -1,0 +1,6 @@
+DJI Mavic 4 Pro fan reconstruction: dimensions in mm
+Blender 5.2.3 LTS
+Officially listed unfolded dimensions without propellers (DJI): 328.7 length x 390.5 width x 135.2 height
+Model without propellers: [392.0, 329.5, 135.4] in X width, Y length, Z height
+Difference without propellers: +1.5 width, +0.8 length, +0.2 height
+Model with propellers: [604.6, 527.5, 143.7] in X width, Y length, Z height
