@@ -16,8 +16,9 @@ producto. Es el ejemplo terminado de la tubería 3D de este repositorio.
 - **Exportación GLB:** `export/mavic4-pro.glb` (2.079.440 bytes).
 - **Renders finales:** `renders/final_*` y la hoja de seis vistas
   `renders/final-six-views.jpg`.
-- **Vídeo:** [demostración de 12,4 s](../../media/mavic4-demo.mp4) y
-  [vista previa GIF](../../media/mavic4-demo.gif).
+- **Vídeo:** [demostración de 12,4 s](../../media/mavic4-demo.es.mp4) y
+  [vista previa GIF](../../media/mavic4-demo.gif). La versión inglesa está en
+  `media/mavic4-demo.mp4`.
 - **QA:** `qa/README.md`, `qa/glb-validation.txt`, `qa/measurements.txt` y
   `qa/viewer-test.json`.
 - **Fuentes:** `sources/SOURCES.es.md` (español) y `sources/SOURCES.md` (inglés).

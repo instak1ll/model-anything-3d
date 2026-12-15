@@ -4,7 +4,7 @@
 
 ![Demostración del despiece 3D](media/mavic4-demo.gif)
 
-[Ver el vídeo de 12,4 s con la fotografía de referencia](media/mavic4-demo.mp4) ·
+[Ver el vídeo de 12,4 s con la fotografía de referencia](media/mavic4-demo.es.mp4) ·
 [Ejemplo Mavic 4 Pro](examples/mavic-4-pro/README.es.md) ·
 [Tutorial](docs/es/tutorial.md) ·
 [English](README.md)
@@ -273,6 +273,7 @@ La versión por defecto es el inglés. La versión española está aparte:
 - [docs/es/tutorial.md](docs/es/tutorial.md)
 - [skill/es/modelar-cualquier-cosa-3d/SKILL.md](skill/es/modelar-cualquier-cosa-3d/SKILL.md)
 - [Ejemplo Mavic en español](examples/mavic-4-pro/README.es.md)
+- [Vídeo de demostración en español](media/mavic4-demo.es.mp4)
 - [Visor del Mavic en español](examples/mavic-4-pro/viewer/es/mavic4-visor.html)
 
 ## Créditos

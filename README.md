@@ -265,6 +265,7 @@ Everything a Spanish speaker needs is separate from the English defaults:
 - [docs/es/tutorial.md](docs/es/tutorial.md)
 - [skill/es/modelar-cualquier-cosa-3d/SKILL.md](skill/es/modelar-cualquier-cosa-3d/SKILL.md)
 - [Spanish Mavic example](examples/mavic-4-pro/README.es.md)
+- [Spanish demo video](media/mavic4-demo.es.mp4)
 - [Spanish Mavic viewer](examples/mavic-4-pro/viewer/es/mavic4-visor.html)
 
 ## Credits

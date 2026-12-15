@@ -21,7 +21,7 @@ Third-party photograph included with attribution:
 - `examples/mavic-4-pro/sources/reference-photo-hayden.jpg` by Hayden Soloviev,
   licensed CC BY 4.0, via Wikimedia Commons. See `licenses/CC-BY-4.0-reference-photo.txt`.
   Its copyright remains with the photographer. It is not our original work, but
-  it is itself CC BY 4.0. The demo video and comparison image include this photo
+  it is itself CC BY 4.0. The demo videos and comparison image include this photo
   with attribution. No endorsement is implied.
 
 Other reference photographs consulted for research are linked in the source list
