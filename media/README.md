@@ -4,6 +4,8 @@
   title cards. It moves from the real reference photograph to the live 3D
   teardown with X-ray and exploded views.
 - `mavic4-demo.es.mp4`: the Spanish version, same 3D footage and duration.
+- `mavic4-demo.en.srt` and `mavic4-demo.es.srt`: optional sidecar captions for
+  the two videos. The videos have no voice-over.
 - `mavic4-demo.gif`: a shorter 3D-only preview of the same teardown. No spoken
   text, so it works for both languages.
 - `reference-vs-model.jpg`: the reference photograph beside the final 3D render.

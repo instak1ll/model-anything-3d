@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,200
+DJI Mavic 4 Pro. Una fotografía real de referencia.
+
+2
+00:00:02,400 --> 00:00:05,000
+El mismo objeto, construido en Blender con referencias públicas.
+
+3
+00:00:05,000 --> 00:00:06,200
+Los rayos X revelan la batería, la placa, los motores y el gimbal.
+
+4
+00:00:06,200 --> 00:00:10,600
+El cuerpo se abre en una vista de despiece.
+
+5
+00:00:10,600 --> 00:00:12,400
+model-anything-3d
