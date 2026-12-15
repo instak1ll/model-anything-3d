@@ -106,7 +106,7 @@ if [ "${NODE_MAJOR:-0}" -lt 20 ]; then
   if [ "$OS" = "Darwin" ]; then
     brew install node
   elif have apt-get; then
-    curl -fsSL https://deb.nodesource.com/setup_22.x | $SUDO -E bash -
+    curl -fsSL https://deb.nodesource.com/setup_22.x | $SUDO bash -
     $SUDO apt-get install -y nodejs
   else
     echo "Install Node.js 20 or newer from https://nodejs.org/ and rerun."
