@@ -4,6 +4,8 @@
 
 ![Demostración del despiece 3D](media/mavic4-demo.gif)
 
+**Demostración en vivo:** [instak1ll.github.io/model-anything-3d](https://instak1ll.github.io/model-anything-3d/)
+
 [Ver el vídeo de 12,4 s con la fotografía de referencia](media/mavic4-demo.es.mp4) ·
 [Ejemplo Mavic 4 Pro](examples/mavic-4-pro/README.es.md) ·
 [Tutorial](docs/es/tutorial.md) ·
@@ -187,8 +189,10 @@ se instalan desde sus fuentes y se acreditan. Los avisos completos están en
 - El visor funciona sin conexión desde `file://` y no tiene servidor.
 
 Enlaces: [README del ejemplo](examples/mavic-4-pro/README.es.md) ·
-[visor sin conexión](examples/mavic-4-pro/viewer/mavic4-visor.html) ·
+[visor sin conexión (inglés)](examples/mavic-4-pro/viewer/mavic4-visor.html) ·
+[visor inglés en vivo](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html) ·
 [visor en español](examples/mavic-4-pro/viewer/es/mavic4-visor.html) ·
+[visor español en vivo](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/es/mavic4-visor.html) ·
 [QA](examples/mavic-4-pro/qa/README.md) ·
 [fuentes](examples/mavic-4-pro/sources/SOURCES.es.md) ·
 [archivo de Blender](examples/mavic-4-pro/blender/mavic4-pro.blend) ·
@@ -208,7 +212,8 @@ Probado en esta versión:
 - Skills en inglés y en español instaladas y listadas por el catálogo de DSH.
 - Reimportación del GLB con `VALIDATION_OK`.
 - Visores en inglés y en español construidos y probados sin errores de página.
-- Capturas del visor y el vídeo de 12,4 s.
+- Capturas del visor, el vídeo de 12,4 s y su versión en español.
+- Sitio de GitHub Pages construido y sirviendo la portada y los dos visores sin conexión.
 
 No probado o no hecho:
 

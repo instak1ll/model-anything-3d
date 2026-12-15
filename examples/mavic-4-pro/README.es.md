@@ -9,8 +9,10 @@ producto. Es el ejemplo terminado de la tubería 3D de este repositorio.
 ## Abrir e inspeccionar
 
 - **Visor 3D (español):** `viewer/es/mavic4-visor.html`, un único HTML sin
-  conexión. Ábrelo en Chrome o Chromium después de clonar. **Inglés:**
-  `viewer/mavic4-visor.html`.
+  conexión. Ábrelo en Chrome o Chromium después de clonar. **En vivo:**
+  [visor en GitHub Pages](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/es/mavic4-visor.html).
+  **Inglés:** `viewer/mavic4-visor.html`, también
+  [en vivo](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html).
 - **Escena de Blender:** `blender/mavic4-pro.blend` (601.424 bytes, Blender 5.2.3
   LTS).
 - **Exportación GLB:** `export/mavic4-pro.glb` (2.079.440 bytes).

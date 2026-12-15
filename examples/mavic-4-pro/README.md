@@ -9,7 +9,10 @@ example for this repository's 3D pipeline.
 ## Open and inspect
 
 - **3D viewer (English):** `viewer/mavic4-visor.html`, a single offline HTML file.
-  Open it in Chrome or Chromium after cloning. **Spanish:** `viewer/es/mavic4-visor.html`.
+  Open it in Chrome or Chromium after cloning. **Live:**
+  [viewer on GitHub Pages](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html).
+  **Spanish:** `viewer/es/mavic4-visor.html`, also
+  [live](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/es/mavic4-visor.html).
 - **Blender scene:** `blender/mavic4-pro.blend` (601,424 bytes, Blender 5.2.3 LTS).
 - **GLB export:** `export/mavic4-pro.glb` (2,079,440 bytes).
 - **Final renders:** `renders/final_*` and the six-view sheet

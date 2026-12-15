@@ -4,6 +4,8 @@
 
 ![3D teardown demo](media/mavic4-demo.gif)
 
+**Live showcase:** [instak1ll.github.io/model-anything-3d](https://instak1ll.github.io/model-anything-3d/)
+
 [Watch the 12.4 s demo with the reference photograph](media/mavic4-demo.mp4) ·
 [Mavic 4 Pro example](examples/mavic-4-pro/README.md) ·
 [Tutorial](docs/tutorial.md) ·
@@ -181,7 +183,9 @@ also installed from upstream and credited. Full notices are in
 
 Links: [example README](examples/mavic-4-pro/README.md) ·
 [offline viewer](examples/mavic-4-pro/viewer/mavic4-visor.html) ·
+[live English viewer](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html) ·
 [Spanish viewer](examples/mavic-4-pro/viewer/es/mavic4-visor.html) ·
+[live Spanish viewer](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/es/mavic4-visor.html) ·
 [QA](examples/mavic-4-pro/qa/README.md) ·
 [source list](examples/mavic-4-pro/sources/SOURCES.md) ·
 [Blender file](examples/mavic-4-pro/blender/mavic4-pro.blend) ·
@@ -200,7 +204,8 @@ Tested in this build:
 - English and Spanish skills installed and listed by the DSH skill catalog.
 - GLB re-import with `VALIDATION_OK`.
 - English and Spanish viewers built and tested with zero page errors.
-- Viewer screenshots and the 12.4 s demo.
+- Viewer screenshots, the 12.4 s demo, and its Spanish version.
+- GitHub Pages site built and serving the landing page and both offline viewers.
 
 Not tested or not done:
 
