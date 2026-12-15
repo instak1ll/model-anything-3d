@@ -22,6 +22,8 @@ example for this repository's 3D pipeline.
 - **QA:** `qa/README.md`, `qa/glb-validation.txt`, `qa/measurements.txt` and
   `qa/viewer-test.json`.
 - **Sources:** `sources/SOURCES.md` (English) and `sources/SOURCES.es.md`.
+- **Original delivery:** [the original request and files](original/README.md),
+  including `LEEME.md`, `FUENTES.md` and the copy `mavic4-simulador.html`.
 - **Viewer notes:** `viewer/README.md`. **Rebuild:** `blender/build_v0.py`,
   `blender/export_glb.py`, `blender/render_final.py` and `viewer/tools/build.mjs`.
 

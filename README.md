@@ -4,7 +4,7 @@
 
 ![3D teardown demo](media/mavic4-demo.gif)
 
-**Live showcase:** [instak1ll.github.io/model-anything-3d](https://instak1ll.github.io/model-anything-3d/)
+**Live showcase (HTML viewer):** [mavic4-visor.html](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html)
 
 [Watch the 12.4 s demo with the reference photograph](media/mavic4-demo.mp4) ·
 [Mavic 4 Pro example](examples/mavic-4-pro/README.md) ·
@@ -24,6 +24,29 @@ picture or a text mesh.
 The worked example is a DJI Mavic 4 Pro, reconstructed from public photographs,
 the manual and FCC filings. It has a triple-camera gimbal, movable propeller
 rigs, X-ray, exploded view and measured dimensions.
+
+## The request behind this repository
+
+I asked the skill for a 3D model of the DJI Mavic 4 Pro. This skill gave me the
+complete original delivery:
+
+- `mavic4-visor.html`: the offline 3D viewer, live
+  [here](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html)
+- `mavic4-simulador.html`: the second copy in the original simulator project,
+  archived in
+  [original/mavic4-simulador.html](examples/mavic-4-pro/original/mavic4-simulador.html)
+- `mavic4-pro.blend`: the Blender model
+- `mavic4-pro.glb`: the GLB export
+- `final-six-views.jpg`: the six-view sheet
+- `LEEME.md`: the full original summary, archived in
+  [original/LEEME.md](examples/mavic-4-pro/original/LEEME.md)
+- `FUENTES.md`: the original sources, archived in
+  [original/FUENTES.md](examples/mavic-4-pro/original/FUENTES.md)
+
+These are the files the skill produced for that request. The original Spanish
+copies are in the [original delivery folder](examples/mavic-4-pro/original/README.md).
+The documentation, viewer and skill in this repository are the updated English
+version, with the Spanish mirror next to them.
 
 ## Reference photo → 3D reconstruction
 
@@ -205,7 +228,8 @@ Tested in this build:
 - GLB re-import with `VALIDATION_OK`.
 - English and Spanish viewers built and tested with zero page errors.
 - Viewer screenshots, the 12.4 s demo, and its Spanish version.
-- GitHub Pages site built and serving the landing page and both offline viewers.
+- GitHub Pages site built, with the English viewer as the site root and the
+  Spanish viewer underneath.
 
 Not tested or not done:
 

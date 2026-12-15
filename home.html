@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>model-anything-3d</title>
+  <style>
+    :root { color-scheme: dark; --bg: #080a0d; --panel: #11161c; --text: #edf1f6; --muted: #9da8b5; --line: #232b34; --orange: #ff7a1a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(1100px 600px at 78% 5%, #17202a 0%, var(--bg) 62%); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: inherit; }
+    .wrap { width: min(1160px, calc(100% - 36px)); margin: 0 auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 19px; font-weight: 700; letter-spacing: 0.02em; text-decoration: none; }
+    .brand span { color: var(--orange); }
+    nav { display: flex; gap: 22px; font-size: 15px; color: var(--muted); }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--text); }
+    .hero { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 44px; align-items: center; padding: 68px 0 54px; }
+    .eyebrow { color: var(--orange); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+    h1 { font-size: clamp(38px, 5.2vw, 68px); line-height: 0.98; letter-spacing: -0.045em; margin: 18px 0 22px; }
+    .lede { color: var(--muted); font-size: 19px; line-height: 1.55; max-width: 610px; margin: 0 0 30px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 13px 18px; border-radius: 999px; font-size: 15px; font-weight: 650; text-decoration: none; border: 1px solid var(--line); background: var(--panel); }
+    .button.primary { background: var(--orange); border-color: var(--orange); color: #150b03; }
+    .button:hover { filter: brightness(1.08); }
+    .install { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #0c1015; max-width: 610px; }
+    .install-label { padding: 11px 15px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+    pre { margin: 0; padding: 15px 17px; overflow-x: auto; color: #cbd5e1; font: 13px/1.65 ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .media { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #0b0f14; box-shadow: 0 24px 70px rgb(0 0 0 / 0.45); }
+    video, img { display: block; width: 100%; height: auto; }
+    .media-caption { padding: 13px 17px; color: var(--muted); font-size: 13px; line-height: 1.5; border-top: 1px solid var(--line); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 0 0 54px; }
+    .card { border: 1px solid var(--line); background: rgb(17 22 28 / 0.72); border-radius: 16px; padding: 21px 22px; }
+    .card h2 { font-size: 17px; margin: 0 0 9px; }
+    .card p { color: var(--muted); font-size: 14px; line-height: 1.55; margin: 0; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 32px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    footer a { color: #d7dee7; }
+    @media (max-width: 880px) { .hero { grid-template-columns: 1fr; padding-top: 46px; } h1 { font-size: clamp(42px, 11vw, 66px); } .features { grid-template-columns: 1fr; } nav { gap: 14px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="home.html">model<span>-</span>anything<span>-</span>3d</a>
+      <nav>
+        <a href="examples/mavic-4-pro/viewer/mavic4-visor.html">Viewer</a>
+        <a href="media/mavic4-demo.mp4">Demo</a>
+        <a href="https://github.com/instak1ll/model-anything-3d">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Blender  ·  MCP  ·  deep research</div>
+          <h1>Ask for any object.<br>Get a 3D package.</h1>
+          <p class="lede">I asked for a 3D model of the DJI Mavic 4 Pro. The skill researched the real references, built it in Blender, validated the GLB and delivered the renders, viewer and QA.</p>
+          <div class="buttons">
+            <a class="button primary" href="examples/mavic-4-pro/viewer/mavic4-visor.html">Open the 3D viewer</a>
+            <a class="button" href="examples/mavic-4-pro/viewer/es/mavic4-visor.html">Ver en español</a>
+            <a class="button" href="https://github.com/instak1ll/model-anything-3d">Read the README</a>
+          </div>
+          <div class="install">
+            <div class="install-label">Install on Windows</div>
+            <pre><code>git clone https://github.com/instak1ll/model-anything-3d.git
+cd model-anything-3d
+powershell -ExecutionPolicy Bypass -File install.ps1</code></pre>
+          </div>
+        </div>
+        <div class="media">
+          <video controls muted loop playsinline poster="media/reference-vs-model.jpg" aria-label="12-second Mavic 4 Pro teardown demo">
+            <source src="media/mavic4-demo.mp4" type="video/mp4">
+          </video>
+          <div class="media-caption">12.4 seconds. Reference photograph to live X-ray and exploded view. The 3D viewer is fully offline.</div>
+        </div>
+      </section>
+
+      <section class="features">
+        <article class="card">
+          <h2>From a sentence</h2>
+          <p>Say “I want an iPhone 18”. The skill researches official specs, the manual, filings and credible leaks, then labels what is known and what is assumed.</p>
+        </article>
+        <article class="card">
+          <h2>Built, not imagined</h2>
+          <p>Blender builds the model through MCP. The GLB is re-imported, dimensions are checked and six final renders are produced.</p>
+        </article>
+        <article class="card">
+          <h2>Open source and honest</h2>
+          <p>Code and docs are MIT. Original media is CC BY 4.0. Third-party tools, the three deep-research projects and the reference photographer are credited.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div>Reference photograph by Hayden Soloviev, CC BY 4.0, via Wikimedia Commons. The model is an independent fan reconstruction, not affiliated with DJI.</div>
+      <div><a href="README.md">README</a> · <a href="README.es.md">Español</a> · <a href="docs/tutorial.md">Tutorial</a> · <a href="CREDITS.md">Credits</a> · <a href="LICENSE">License</a></div>
+    </footer>
+  </div>
+</body>
+</html>

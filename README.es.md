@@ -4,7 +4,7 @@
 
 ![Demostración del despiece 3D](media/mavic4-demo.gif)
 
-**Demostración en vivo:** [instak1ll.github.io/model-anything-3d](https://instak1ll.github.io/model-anything-3d/)
+**Demostración en vivo (visor HTML):** [mavic4-visor.html](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html)
 
 [Ver el vídeo de 12,4 s con la fotografía de referencia](media/mavic4-demo.es.mp4) ·
 [Ejemplo Mavic 4 Pro](examples/mavic-4-pro/README.es.md) ·
@@ -24,6 +24,29 @@ y un `.glb` reales, no una imagen ni una malla de texto.
 El ejemplo resuelto es un DJI Mavic 4 Pro reconstruido con fotografías públicas,
 el manual y expedientes de la FCC. Tiene un gimbal de tres cámaras, rigs de
 hélices móviles, rayos X, vista de despiece y dimensiones medidas.
+
+## La petición que originó este repositorio
+
+Pedí a la skill un modelo 3D del DJI Mavic 4 Pro. Esta skill me dio el paquete
+original completo:
+
+- `mavic4-visor.html`: el visor 3D sin conexión, en vivo
+  [aquí](https://instak1ll.github.io/model-anything-3d/examples/mavic-4-pro/viewer/mavic4-visor.html)
+- `mavic4-simulador.html`: la copia en el proyecto antiguo del simulador,
+  archivada en
+  [original/mavic4-simulador.html](examples/mavic-4-pro/original/mavic4-simulador.html)
+- `mavic4-pro.blend`: el modelo de Blender
+- `mavic4-pro.glb`: la exportación GLB
+- `final-six-views.jpg`: la hoja de las seis vistas
+- `LEEME.md`: el resumen original completo, archivado en
+  [original/LEEME.md](examples/mavic-4-pro/original/LEEME.md)
+- `FUENTES.md`: las fuentes originales, archivadas en
+  [original/FUENTES.md](examples/mavic-4-pro/original/FUENTES.md)
+
+Son los archivos que produjo la skill para esa petición. Los originales en
+español están en la [carpeta de entrega original](examples/mavic-4-pro/original/README.md).
+La documentación, el visor y la skill de este repositorio son la versión
+actualizada en inglés, con el espejo en español al lado.
 
 ## Fotografía de referencia → reconstrucción 3D
 
@@ -213,7 +236,8 @@ Probado en esta versión:
 - Reimportación del GLB con `VALIDATION_OK`.
 - Visores en inglés y en español construidos y probados sin errores de página.
 - Capturas del visor, el vídeo de 12,4 s y su versión en español.
-- Sitio de GitHub Pages construido y sirviendo la portada y los dos visores sin conexión.
+- Sitio de GitHub Pages construido, con el visor inglés como raíz del sitio y
+  el visor español debajo.
 
 No probado o no hecho:
 

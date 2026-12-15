@@ -24,6 +24,8 @@ producto. Es el ejemplo terminado de la tubería 3D de este repositorio.
 - **QA:** `qa/README.md`, `qa/glb-validation.txt`, `qa/measurements.txt` y
   `qa/viewer-test.json`.
 - **Fuentes:** `sources/SOURCES.es.md` (español) y `sources/SOURCES.md` (inglés).
+- **Entrega original:** [la petición original y sus archivos](original/README.md),
+  con `LEEME.md`, `FUENTES.md` y la copia `mavic4-simulador.html`.
 - **Notas del visor:** `viewer/README.md`. **Reconstrucción:**
   `blender/build_v0.py`, `blender/export_glb.py`, `blender/render_final.py` y
   `viewer/tools/build.mjs`.
